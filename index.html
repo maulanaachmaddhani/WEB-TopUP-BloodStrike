@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topup Bloodstrike Gold - Game Topup Terpercaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Bloodstrike Topup</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Produk</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="cart-icon" onclick="toggleCart()">
+                <span id="cart-count">0</span>
+                🛒
+            </div>
+        </nav>
+    </header>
+
+<section id="home" class="hero hero-bg">
+        <div class="hero-content">
+            <h2>Topup Gold Bloodstrike Mudah & Cepat</h2>
+            <p>Dapatkan gold Bloodstrike dengan harga terbaik. Proses instan, aman, dan terpercaya.</p>
+            <a href="#products" class="btn-primary">Mulai Topup</a>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <h2>Pilih Paket Gold Anda</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <h3>120 Gold</h3>
+                <p class="price">Rp 15.000</p>
+                <button class="btn-add" onclick="addToCart('120 Gold', 15000)">Tambah ke Keranjang</button>
+            </div>
+            <div class="product-card">
+                <h3>240 Gold</h3>
+                <p class="price">Rp 30.000</p>
+                <button class="btn-add" onclick="addToCart('240 Gold', 30000)">Tambah ke Keranjang</button>
+            </div>
+            <div class="product-card">
+                <h3>610 Gold</h3>
+                <p class="price">Rp 75.000</p>
+                <button class="btn-add" onclick="addToCart('610 Gold', 75000)">Tambah ke Keranjang</button>
+            </div>
+            <div class="product-card">
+                <h3>980 Gold</h3>
+                <p class="price">Rp 120.000</p>
+                <button class="btn-add" onclick="addToCart('980 Gold', 120000)">Tambah ke Keranjang</button>
+            </div>
+            <div class="product-card">
+                <h3>1980 Gold</h3>
+                <p class="price">Rp 240.000</p>
+                <button class="btn-add" onclick="addToCart('1980 Gold', 240000)">Tambah ke Keranjang</button>
+            </div>
+            <div class="product-card">
+                <h3>3280 Gold</h3>
+                <p class="price">Rp 400.000</p>
+                <button class="btn-add" onclick="addToCart('3280 Gold', 400000)">Tambah ke Keranjang</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="toggleCart()">&times;</span>
+            <h2>Keranjang Belanja</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <p>Total: Rp <span id="total-price">0</span></p>
+                <button class="btn-checkout" onclick="showCheckout()">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="hideCheckout()">&times;</span>
+            <h2>Checkout</h2>
+            <form id="checkout-form">
+                <label for="player-id">Player ID:</label>
+                <input type="text" id="player-id" required>
+
+                <label for="nickname">Nickname:</label>
+                <input type="text" id="nickname" required>
+
+                <label for="payment-method">Metode Pembayaran:</label>
+                <select id="payment-method" required>
+                    <option value="">Pilih Metode</option>
+                    <option value="gopay">GoPay</option>
+                    <option value="ovo">OVO</option>
+                    <option value="dana">DANA</option>
+                    <option value="bank">Transfer Bank</option>
+                </select>
+
+                <button type="submit" class="btn-submit">Bayar Sekarang</button>
+            </form>
+        </div>
+    </div>
+
+    <section id="contact" class="contact">
+        <h2>Kontak Kami</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Layanan Pengaduan Konsumen</h3>
+                <p>Email: admin@bloodstriketopup.com</p>
+                <p>Hub: +62 877-9689-5736</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <h2>FAQ - Pertanyaan Umum</h2>
+        <div class="faq-content">
+            <div class="faq-item">
+                <h3>Apakah topup Bloodstrike aman?</h3>
+                <p>Ya, kami menggunakan sistem keamanan tinggi untuk memastikan transaksi Anda aman dan terlindungi.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Berapa lama proses topup?</h3>
+                <p>Proses topup biasanya selesai dalam 1-5 menit setelah pembayaran dikonfirmasi.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Apakah ada biaya tambahan?</h3>
+                <p>Tidak ada biaya tambahan selain harga paket yang tertera.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Bagaimana jika topup gagal?</h3>
+                <p>Hubungi layanan pelanggan kami untuk mendapatkan refund atau penyelesaian masalah.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>Tentang Kami</h2>
+        <div class="about-content">
+            <p>Bloodstrike Topup adalah layanan topup gold Bloodstrike terpercaya di Indonesia. Kami berkomitmen untuk memberikan pengalaman topup yang cepat, aman, dan mudah bagi para pemain Bloodstrike.</p>
+            <p>Dengan tim profesional dan sistem otomatis, kami memastikan setiap transaksi berjalan lancar tanpa kendala. Bergabunglah dengan ribuan pemain yang telah mempercayai layanan kami.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Bloodstrike Topup. Semua hak dilindungi.</p>
+        <p>FAQ  |   Pusat Bantuan   | Syarat dan Ketentuan  | Kebijakan Privasi
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
